@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sorrento Wonders Apartment — Holiday Stays & Experiences</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          display: ['"Cormorant Garamond"', 'serif'],
+          sans: ['Manrope', 'sans-serif'],
+        },
+        colors: {
+          sand: { 50: '#FAF7F2', 100: '#F2EBDF', 200: '#E5D8C2', 300: '#D2BE9C', 400: '#B89B70', 500: '#9C7E52' },
+          sea: { 50: '#EEF6F8', 100: '#D6E8ED', 400: '#5A93A4', 600: '#2C6478', 700: '#1E4A5A', 900: '#0E2B36' },
+          sun: { 400: '#E8A95C', 500: '#D88A30' },
+        },
+      },
+    },
+  };
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { background: #FAF7F2; color: #0E2B36; font-family: 'Manrope', sans-serif; -webkit-font-smoothing: antialiased; }
+  .text-balance { text-wrap: balance; }
+  .grain::before {
+    content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 1; opacity: 0.035;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  @keyframes reveal { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+  .reveal { animation: reveal 0.8s cubic-bezier(0.16, 1, 0.3, 1) both; }
+  .card-lift { transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.5s cubic-bezier(0.16, 1, 0.3, 1); }
+  .card-lift:hover { transform: translateY(-4px); box-shadow: 0 20px 60px -20px rgba(14,43,54,0.25); }
+  .font-display { font-family: 'Cormorant Garamond', serif; }
+</style>
+</head>
+<body class="grain">
+<div class="fixed inset-0 -z-10" style="background: linear-gradient(180deg, #FAF7F2 0%, #FAF7F2 60%, rgba(238,246,248,0.4) 100%);"></div>
+<div class="fixed inset-0 -z-10" style="opacity: 0.07; background-image: radial-gradient(circle at 20% 10%, #2C6478 0%, transparent 40%), radial-gradient(circle at 80% 90%, #E8A95C 0%, transparent 40%);"></div>
+
+<nav class="relative z-20 max-w-6xl mx-auto px-6 pt-8 flex items-center justify-between">
+  <a href="#" class="flex items-center gap-2.5">
+    <div class="w-9 h-9 rounded-full bg-sea-900 flex items-center justify-center">
+      <span class="font-display text-xl text-sand-50 leading-none">S</span>
+    </div>
+    <span class="font-display text-xl text-sea-900 leading-tight hidden sm:block">
+      Sorrento Wonders
+      <span class="block text-xs uppercase tracking-[0.25em] text-sea-600/70 font-sans font-medium">Apartment</span>
+    </span>
+  </a>
+  <div class="hidden md:flex items-center gap-8 text-sm">
+    <a href="#private" class="text-sea-900/80 hover:text-sea-900">Private Tours</a>
+    <a href="#sharing" class="text-sea-900/80 hover:text-sea-900">Shared Tours</a>
+    <a href="#other" class="text-sea-900/80 hover:text-sea-900">Services</a>
+  </div>
+  <a href="https://wa.me/393661439163?text=Hi!%20I'd%20like%20to%20request%20some%20info." target="_blank" class="bg-sea-900 text-sand-50 text-sm font-medium px-5 py-2.5 rounded-full hover:bg-[#25D366] transition-colors">WhatsApp</a>
+</nav>
+
+<header class="relative z-10 max-w-6xl mx-auto px-6 pt-20 pb-24 sm:pt-32 sm:pb-32">
+  <div class="reveal max-w-3xl">
+    <p class="text-xs uppercase tracking-[0.35em] text-sun-500 font-semibold mb-6">Holiday apartment · Sorrento, Italy</p>
+    <h1 class="font-display text-6xl sm:text-7xl md:text-8xl leading-[0.95] text-sea-900 text-balance">
+      Your stay,<span class="italic text-sea-600"> our </span>experiences.
+    </h1>
+    <p class="mt-7 text-lg sm:text-xl text-sea-900/70 leading-relaxed max-w-xl">
+      Sorrento Wonders Apartment is your home on the Amalfi Coast. Boat tours, transfers, excursions: everything just one WhatsApp message away.
+    </p>
+    <div class="mt-10 flex flex-wrap gap-3">
+      <a href="#private" class="bg-sea-900 text-sand-50 px-7 py-3.5 rounded-full text-sm font-medium hover:bg-sea-700 transition-colors">Discover experiences</a>
+      <a href="https://wa.me/393661439163?text=Hi!%20I'd%20like%20some%20general%20info." target="_blank" class="border border-sea-900/20 text-sea-900 px-7 py-3.5 rounded-full text-sm font-medium hover:bg-sea-900 hover:text-sand-50 transition-colors flex items-center gap-2">
+        <svg viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24z"/></svg>
+        Message us now
+      </a>
+    </div>
+  </div>
+  <div class="reveal mt-20 grid grid-cols-2 sm:grid-cols-4 gap-6 sm:gap-10 max-w-3xl" style="animation-delay: 0.2s;">
+    <div><p class="font-display text-3xl sm:text-4xl text-sea-900 leading-none">Capri</p><p class="text-xs uppercase tracking-[0.18em] text-sea-600/70 mt-2 font-medium">Exclusive tours</p></div>
+    <div><p class="font-display text-3xl sm:text-4xl text-sea-900 leading-none">Positano</p><p class="text-xs uppercase tracking-[0.18em] text-sea-600/70 mt-2 font-medium">& Amalfi Coast</p></div>
+    <div><p class="font-display text-3xl sm:text-4xl text-sea-900 leading-none">Private</p><p class="text-xs uppercase tracking-[0.18em] text-sea-600/70 mt-2 font-medium">& Shared</p></div>
+    <div><p class="font-display text-3xl sm:text-4xl text-sea-900 leading-none">24/7</p><p class="text-xs uppercase tracking-[0.18em] text-sea-600/70 mt-2 font-medium">WhatsApp concierge</p></div>
+  </div>
+</header>
+
+<section id="private" class="py-20 sm:py-28 relative">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="max-w-2xl mb-12 sm:mb-16">
+      <p class="text-xs uppercase tracking-[0.3em] text-sun-500 font-semibold mb-4">Exclusive experiences</p>
+      <h2 class="font-display text-5xl sm:text-6xl leading-[1.02] text-sea-900 text-balance">Private Boat Tours</h2>
+      <p class="mt-5 text-base sm:text-lg text-sea-900/70 leading-relaxed">Your own boat. Dedicated skipper. Fully customizable itinerary. The ultimate freedom on the Sorrento sea.</p>
+    </div>
+    <div class="grid sm:grid-cols-2 gap-5 sm:gap-6" id="private-grid"></div>
+  </div>
+</section>
+
+<section id="sharing" class="py-20 sm:py-28 relative">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="max-w-2xl mb-12 sm:mb-16">
+      <p class="text-xs uppercase tracking-[0.3em] text-sun-500 font-semibold mb-4">Small group · max 12</p>
+      <h2 class="font-display text-5xl sm:text-6xl leading-[1.02] text-sea-900 text-balance">Shared Boat Tours</h2>
+      <p class="mt-5 text-base sm:text-lg text-sea-900/70 leading-relaxed">The boat experience at accessible prices, always with an intimate atmosphere. Never more than 12 guests onboard.</p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6" id="sharing-grid"></div>
+  </div>
+</section>
+
+<section id="other" class="py-20 sm:py-28 relative">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="max-w-2xl mb-12 sm:mb-16">
+      <p class="text-xs uppercase tracking-[0.3em] text-sun-500 font-semibold mb-4">Transfers & excursions</p>
+      <h2 class="font-display text-5xl sm:text-6xl leading-[1.02] text-sea-900 text-balance">Everything else you need</h2>
+      <p class="mt-5 text-base sm:text-lg text-sea-900/70 leading-relaxed">From airport transfers to quad tours, from Pompeii to limoncello: we arrange it all for you.</p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6" id="other-grid"></div>
+  </div>
+</section>
+
+<section class="relative py-24 sm:py-32">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <p class="text-xs uppercase tracking-[0.3em] text-sun-500 font-semibold mb-6">24/7 concierge</p>
+    <h2 class="font-display text-5xl sm:text-6xl leading-[1.02] text-sea-900 text-balance">
+      Not sure what to pick?<span class="block italic text-sea-600 mt-1">Just message us — we'll handle it.</span>
+    </h2>
+    <p class="mt-6 text-base sm:text-lg text-sea-900/70 leading-relaxed max-w-xl mx-auto">
+      The easiest way to plan your holiday is to message us on WhatsApp. We reply within minutes — in English, Italian or Spanish.
+    </p>
+    <a href="https://wa.me/393661439163?text=Hi!%20I'm%20a%20guest%20at%20Sorrento%20Wonders%20Apartment%20and%20I'd%20like%20to%20request%20some%20info." target="_blank" class="mt-10 inline-flex items-center gap-3 bg-[#25D366] text-white px-8 py-4 rounded-full font-medium text-base hover:bg-[#1ebe57] transition-colors" style="box-shadow: 0 20px 60px -20px rgba(37,211,102,0.7);">
+      <svg viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.978-1.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/></svg>
+      Message us on WhatsApp
+    </a>
+    <p class="mt-5 text-sm text-sea-900/50 font-medium">+39 366 143 9163</p>
+  </div>
+</section>
+
+<footer class="border-t border-sand-200 mt-16">
+  <div class="max-w-6xl mx-auto px-6 py-10 flex flex-col sm:flex-row justify-between gap-4 text-sm text-sea-900/60">
+    <p class="font-display text-lg text-sea-900">Sorrento Wonders Apartment</p>
+    <p>© <span id="year"></span> — Sorrento, Italy</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/393661439163?text=Hi!%20I'd%20like%20to%20request%20some%20info." target="_blank" aria-label="WhatsApp" class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center hover:scale-110 transition-transform" style="box-shadow: 0 15px 40px -10px rgba(37,211,102,0.7);">
+  <svg viewBox="0 0 24 24" fill="currentColor" class="w-7 h-7"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.978-1.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/></svg>
+</a>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+const WHATSAPP = '393661439163';
+const wa = (text) => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`;
+
+const privateBoatTours = [
+  { title: "Private Capri", subtitle: "Private boat tour", description: "Full island tour, Blue Grotto, Faraglioni, Green Grotto, swim stops in the most exclusive bays.", duration: "6–8 hours", highlights: ["Dedicated skipper", "Snorkeling", "Onboard aperitif"], msg: "Hi! I'd like to request info for the Private Capri boat tour.", badge: "Most requested" },
+  { title: "Private Positano & Amalfi", subtitle: "Private boat tour", description: "The Amalfi Coast from the sea: Positano, Praiano, Furore, Conca dei Marini and Amalfi. Stops and swims in the most stunning grottoes.", duration: "7–8 hours", highlights: ["Full coast", "Onboard lunch", "Photos & drone"], msg: "Hi! I'd like to request info for the Private Positano & Amalfi boat tour." },
+  { title: "Private Sunset", subtitle: "Aperitif at golden hour", description: "The 2 most magical hours of the day. Golden Amalfi Coast from the sea, prosecco onboard, music and atmosphere.", duration: "2–3 hours", highlights: ["Aperitif included", "Golden hour", "Romantic"], msg: "Hi! I'd like to request info for the Private Sunset boat tour." },
+  { title: "Private Capri + Positano", subtitle: "Exclusive combined tour", description: "The most complete experience: morning in Capri, lunch in a bay, afternoon along the Amalfi Coast. Just for you.", duration: "8–9 hours", highlights: ["Full day", "Combined", "Premium"], msg: "Hi! I'd like to request info for the Private Capri + Positano combined boat tour." },
+];
+
+const sharedBoatTours = [
+  { title: "Shared Capri", subtitle: "Shared tour (max 12)", description: "The Capri experience in a small group, never more than 12 guests onboard. Intimate atmosphere.", duration: "7 hours", highlights: ["Max 12 people", "Full island tour", "Swim stops"], msg: "Hi! I'd like to request info for the Shared Capri boat tour (max 12)." },
+  { title: "Shared Positano & Amalfi", subtitle: "Shared tour (max 12)", description: "Amalfi Coast by sea in shared formula. Small group, great experience.", duration: "7 hours", highlights: ["Max 12 people", "Full coast", "Swim stops"], msg: "Hi! I'd like to request info for the Shared Positano & Amalfi boat tour (max 12)." },
+  { title: "Shared Sunset", subtitle: "Shared sunset (max 12)", description: "Sunset along the Amalfi Coast in good company. Onboard aperitif and a unique atmosphere.", duration: "2 hours", highlights: ["Max 12 people", "Aperitif", "Sunset"], msg: "Hi! I'd like to request info for the Shared Sunset boat tour (max 12)." },
+];
+
+const otherServices = [
+  { title: "Airport Transfer", subtitle: "Private NCC car", description: "Transfers to/from Naples Capodichino, Rome Fiumicino, train stations and ports. Comfort cars or vans.", highlights: ["Pro NCC driver", "Punctuality", "Luggage included"], msg: "Hi! I'd like to request info for the Airport Transfer service." },
+  { title: "Quad Excursion", subtitle: "Off-road adventure", description: "Scenic trails across the Sorrento Peninsula by quad. Olive groves, lemon orchards and breathtaking views.", duration: "3 hours", highlights: ["Expert guide", "Unique views", "Adrenaline"], msg: "Hi! I'd like to request info for the Quad Excursion." },
+  { title: "Guided Walking Tours", subtitle: "Walking tour", description: "Sorrento, Pompeii, Path of the Gods, Lemon Path. Licensed local guide.", highlights: ["Certified guides", "History & nature", "Customizable"], msg: "Hi! I'd like to request info for the Guided Walking Tours." },
+  { title: "Lemon Tour", subtitle: "Local experience", description: "Visit a historic Sorrento lemon grove. Limoncello tasting, local products and tradition.", duration: "2 hours", highlights: ["Limoncello tasting", "Local & authentic", "Family friendly"], msg: "Hi! I'd like to request info for the Lemon Tour." },
+  { title: "Cooking Class", subtitle: "Neapolitan cuisine", description: "Learn to make pizza, gnocchi or tiramisù with local chefs. An authentic experience.", duration: "3 hours", highlights: ["Local chef", "All included", "Hands-on"], msg: "Hi! I'd like to request info for the Cooking Class." },
+  { title: "Pompeii & Vesuvius", subtitle: "Guided excursion", description: "Half or full day exploring the ruins of Pompeii and the Vesuvius trails. Transfer included.", highlights: ["Skip the line", "Private transfer", "Guide"], msg: "Hi! I'd like to request info for the Pompeii & Vesuvius excursion." },
+];
+
+function renderCard(exp) {
+  const badge = exp.badge ? `<span class="absolute -top-2.5 left-6 bg-sea-700 text-sand-50 text-[10px] uppercase tracking-[0.18em] px-3 py-1 rounded-full font-medium">${exp.badge}</span>` : '';
+  const duration = exp.duration ? `<span class="shrink-0 text-xs text-sand-500 border border-sand-300 rounded-full px-3 py-1 font-medium ml-3">${exp.duration}</span>` : '';
+  const highlights = exp.highlights.map(h => `<li class="text-[11px] text-sea-700 bg-sea-50 rounded-full px-2.5 py-1 font-medium">${h}</li>`).join('');
+  return `<a href="${wa(exp.msg)}" target="_blank" rel="noopener noreferrer" class="card-lift group relative flex flex-col bg-white/70 border border-sand-200 rounded-2xl p-6 sm:p-7 hover:border-sea-600/40" style="backdrop-filter: blur(4px);">
+    ${badge}
+    <div class="flex items-start justify-between mb-3">
+      <div>
+        <p class="text-xs uppercase tracking-[0.2em] text-sea-600/80 font-medium mb-2">${exp.subtitle}</p>
+        <h3 class="font-display text-3xl sm:text-[2rem] leading-[1.05] text-sea-900">${exp.title}</h3>
+      </div>
+      ${duration}
+    </div>
+    <p class="text-sm leading-relaxed text-sea-900/70 mb-5 flex-1">${exp.description}</p>
+    <ul class="flex flex-wrap gap-1.5 mb-6">${highlights}</ul>
+    <div class="flex items-center justify-between pt-4 border-t border-sand-200">
+      <span class="text-sm font-medium text-sea-900">Request on WhatsApp</span>
+      <span class="flex items-center justify-center w-9 h-9 rounded-full bg-sea-900 text-sand-50 transition-all group-hover:bg-[#25D366]">
+        <svg viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.978-1.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/></svg>
+      </span>
+    </div>
+  </a>`;
+}
+
+document.getElementById('private-grid').innerHTML = privateBoatTours.map(renderCard).join('');
+document.getElementById('sharing-grid').innerHTML = sharedBoatTours.map(renderCard).join('');
+document.getElementById('other-grid').innerHTML = otherServices.map(renderCard).join('');
+</script>
+</body>
+</html>
